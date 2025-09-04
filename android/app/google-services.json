@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "866653223980",
+    "project_id": "cardlet-95079",
+    "storage_bucket": "cardlet-95079.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866653223980:android:47616d9bc2d7a15ac1e589",
+        "android_client_info": {
+          "package_name": "com.example.cardlet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV8Ri_w2U96Q7lv1UW3oV5VKxxVzpL28I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
